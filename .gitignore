@@ -11,3 +11,4 @@ build/
 backend/uploads/*
 !backend/uploads/.gitkeep
 coverage/
+.git-backup/
