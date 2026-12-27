@@ -105,7 +105,7 @@ export default function Home() {
             transition={{ delay: 0.35, duration: 0.7 }}
             className="eyebrow eyebrow-light"
           >
-            Interior design studio · Since 2013
+            Interior design studio 
           </motion.span>
 
           <motion.h1
